@@ -1,0 +1,26 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  page:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: ./setup.sh
+      - working-directory: tests
+        run: |
+          npm ci
+          npx playwright-core install --with-deps chromium
+      - run: |
+          ./start.sh > server.log 2>&1 &
+          for i in $(seq 60); do curl -sf -o /dev/null http://127.0.0.1:5303/ && break; sleep 1; done
+          node tests/check.mjs || { cat server.log; exit 1; }

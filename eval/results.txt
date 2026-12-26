@@ -1,0 +1,88 @@
+                                                            n | 50 ms: P   R   F | 150 ms: P   R   F
+synthetic/harmonium
+   pYIN, plain                                              2 |      100  83  90 |       100  83  90
+   pYIN + note model                                        2 |      100  83  90 |       100  83  90
+   Dettato raw, one line                                    2 |      100 100 100 |       100 100 100
+   Dettato repaired, one line                               2 |      100 100 100 |       100 100 100
+   Dettato raw, all notes                                   2 |      100 100 100 |       100 100 100
+synthetic/harmonium, fast
+   pYIN, plain                                              2 |      100  76  86 |       100  76  86
+   pYIN + note model                                        2 |      100  76  86 |       100  76  86
+   Dettato raw, one line                                    2 |      100 100 100 |       100 100 100
+   Dettato repaired, one line                               2 |      100 100 100 |       100 100 100
+   Dettato raw, all notes                                   2 |      100 100 100 |       100 100 100
+synthetic/harmonium + held Sa
+   pYIN, plain                                              2 |       16  17  16 |        22  23  22
+   pYIN + note model                                        2 |       16  17  16 |        22  23  22
+   Dettato raw, one line                                    2 |      100 100 100 |       100 100 100
+   Dettato repaired, one line                               2 |      100 100 100 |       100 100 100
+   Dettato raw, all notes                                   2 |       90 100  94 |        90 100  94
+synthetic/harmonium + tanpura + tabla
+   pYIN, plain                                              2 |        9  15  11 |         9  15  11
+   pYIN + note model                                        2 |       11  15  13 |        11  15  13
+   Dettato raw, one line                                    2 |       53  77  63 |        53  77  63
+   Dettato repaired, one line                               2 |       60  74  67 |        63  77  69
+   Dettato raw, all notes                                   2 |       23  97  38 |        23  97  38
+synthetic/voice, short slides
+   pYIN, plain                                              2 |       67  59  62 |       100  88  94
+   pYIN + note model                                        2 |       97  85  91 |       100  88  94
+   Dettato raw, one line                                    2 |       91  68  77 |       100  74  84
+   Dettato repaired, one line                               2 |       85  65  73 |       100  76  87
+   Dettato raw, all notes                                   2 |       92  74  81 |       100  79  88
+synthetic/voice, long meend
+   pYIN, plain                                              2 |       24  21  22 |        36  31  33
+   pYIN + note model                                        2 |       23  21  22 |        59  52  55
+   Dettato raw, one line                                    2 |       69  21  29 |        81  28  39
+   Dettato repaired, one line                               2 |       67  21  29 |        80  31  40
+   Dettato raw, all notes                                   2 |       69  21  29 |        81  28  39
+synthetic/voice, kan and gamak
+   pYIN, plain                                              2 |       49  50  49 |        83  85  84
+   pYIN + note model                                        2 |       89  80  84 |        97  88  92
+   Dettato raw, one line                                    2 |       85  77  81 |        97  88  92
+   Dettato repaired, one line                               2 |       68  62  65 |        97  88  92
+   Dettato raw, all notes                                   2 |       85  77  81 |        97  88  92
+synthetic/voice, meend + tanpura + tabla
+   pYIN, plain                                              2 |       13  17  15 |        27  38  32
+   pYIN + note model                                        2 |       12  12  11 |        28  32  29
+   Dettato raw, one line                                    2 |        4   8   6 |         7  14  10
+   Dettato repaired, one line                               2 |       20  28  23 |        28  40  33
+   Dettato raw, all notes                                   2 |       12  40  18 |        16  54  25
+assembled/accordion notes
+   pYIN, plain                                              2 |       97  90  93 |       100  92  96
+   pYIN + note model                                        2 |       97  90  93 |       100  92  96
+   Dettato raw, one line                                    2 |      100 100 100 |       100 100 100
+   Dettato repaired, one line                               2 |      100 100 100 |       100 100 100
+   Dettato raw, all notes                                   2 |      100 100 100 |       100 100 100
+assembled/accordion notes + tanpura + tabla
+   pYIN, plain                                              2 |       28  37  32 |        43  57  49
+   pYIN + note model                                        2 |       32  37  34 |        49  57  53
+   Dettato raw, one line                                    2 |       21  32  25 |        21  32  25
+   Dettato repaired, one line                               2 |       30  40  34 |        30  40  34
+   Dettato raw, all notes                                   2 |       24  89  38 |        25  92  39
+real/solo voice (vocadito)
+   pYIN, plain                                             20 |       53  49  51 |        74  69  71
+   pYIN + note model                                       20 |       68  64  66 |        81  75  78
+   second human listener                                   20 |       81  68  74 |        88  75  81
+   Dettato raw, one line                                    9 |       68  55  60 |        85  68  75
+   Dettato repaired, one line                               9 |       67  52  58 |        86  67  75
+   Dettato raw, all notes                                   9 |       63  58  60 |        78  71  74
+real/solo voice (vocadito), clips the model also ran
+   pYIN, plain                                              9 |       53  50  51 |        76  72  73
+   pYIN + note model                                        9 |       68  65  67 |        81  77  79
+   Dettato raw, one line                                    9 |       68  55  60 |        85  68  75
+   Dettato repaired, one line                               9 |       67  52  58 |        86  67  75
+   Dettato raw, all notes                                   9 |       63  58  60 |        78  71  74
+
+Sa: first guess right / in first three
+   synthetic pYIN + note model         13/16   16/16
+   synthetic Dettato raw, one line     14/16   15/16
+   assembled pYIN + note model         4/4   4/4
+   assembled Dettato raw, one line     4/4   4/4
+   saraga    pYIN + note model         7/12   12/12
+   saraga    Dettato raw, one line     2/6   6/6
+
+Saraga phrases, Sa given: labelled svaras found in order / written svaras that are in the label
+   pYIN + note model        all                      phrases  54  found 155/170   written 493
+   pYIN + note model        same phrases as model    phrases  12  found 26/31   written 103
+   Dettato raw, one line    all                      phrases  12  found 12/31   written 47
+   Dettato raw, one line    same phrases as model    phrases  12  found 12/31   written 47

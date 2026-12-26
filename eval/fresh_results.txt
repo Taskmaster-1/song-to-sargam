@@ -1,0 +1,21 @@
+harmonium + held Sa seed 21: right 1.00 found 1.00, crowded warning False, marked sure 1.00
+harmonium + held Sa seed 22: right 1.00 found 1.00, crowded warning False, marked sure 1.00
+harmonium + held Sa seed 23: right 1.00 found 1.00, crowded warning False, marked sure 1.00
+harmonium seed 21: right 1.00 found 1.00, crowded warning False, marked sure 1.00
+harmonium + tanpura + tabla seed 21: right 0.78 found 0.88, crowded warning True, marked sure 0.67
+real|solo voice (vocadito)|35 F at half overlap 0.623 at shipped overlap 0.635
+assembled|accordion notes|1 F at half overlap 1.0 at shipped overlap 1.0
+   synthetic|harmonium + held Sa|1 1.0
+   synthetic|harmonium + held Sa|2 1.0
+   synthetic|voice, short slides|1 0.79
+   synthetic|voice, long meend|1 0.48
+   synthetic|voice, long meend|2 0.29
+   real|solo voice (vocadito)|7 0.79
+   real|solo voice (vocadito)|9 0.78
+   real|solo voice (vocadito)|11 0.74
+   real|solo voice (vocadito)|15 0.7
+   real|solo voice (vocadito)|25 0.78
+   real|solo voice (vocadito)|27 0.83
+   real|solo voice (vocadito)|29 0.79
+   real|solo voice (vocadito)|31 0.72
+   real|solo voice (vocadito)|35 0.62
