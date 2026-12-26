@@ -1,0 +1,12 @@
+weights [-0.9519, 1.1041, 0.9942, 1.8356, 1.6339, -0.074, -0.5184, 2.8334]
+tuning clips 949 notes; right overall 0.805
+   score 0-0.6: 132 notes, 0.48 right
+   score 0.6-0.75: 162 notes, 0.68 right
+   score 0.75-0.85: 180 notes, 0.78 right
+   score 0.85-1: 475 notes, 0.95 right
+test clips 1074 notes; right overall 0.801
+   score 0-0.6: 128 notes, 0.46 right
+   score 0.6-0.75: 161 notes, 0.69 right
+   score 0.75-0.85: 172 notes, 0.74 right
+   score 0.85-1: 613 notes, 0.92 right
+Saraga: 156/170 labelled svaras found in order; with Sa deliberately wrong (mean of 11 shifts) 62/170

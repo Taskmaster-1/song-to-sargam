@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Song to sargam</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>Song to sargam</h1>
+  <p id="what">Hear a tune, see which harmonium keys to press.</p>
+  <div class="pick">
+    <button id="choose" class="main">Choose a recording</button>
+    <input id="file" type="file" accept="audio/*,.wav,.mp3,.m4a,.ogg,.flac" hidden>
+  </div>
+</header>
+
+<main>
+  <section id="bar" aria-label="This recording">
+    <p id="status" role="status" aria-live="polite">Loading a sample…</p>
+    <div id="sa" role="group" aria-label="Which note is Sa?" hidden>
+      <span class="q">Which note is Sa?</span>
+      <span id="saBtns"></span>
+      <select id="saMore" aria-label="Choose another Sa"></select>
+      <button id="saHear" class="quiet">Hear Sa</button>
+    </div>
+  </section>
+
+  <section id="stage" aria-label="Notes falling onto the harmonium">
+    <canvas id="lane" aria-hidden="true"></canvas>
+    <div id="now" aria-hidden="true"></div>
+    <div id="case">
+      <div id="stops" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div id="keys" tabindex="0" role="application" aria-label="Harmonium keyboard. Sa Re Ga Ma Pa Dha Ni are on the letters A S D F G H J."></div>
+    </div>
+  </section>
+
+  <section id="controls" aria-label="Playback">
+    <canvas id="map" tabindex="0" role="slider" aria-label="Position in the tune. Drag to repeat a part." aria-valuemin="0" aria-valuenow="0"></canvas>
+    <div class="row">
+      <button id="play" class="main" disabled>Play</button>
+      <div class="seg" id="speed" role="group" aria-label="Speed">
+        <button data-v="0.35">Very slow</button><button data-v="0.6">Slow</button><button data-v="1" aria-pressed="true">Full</button>
+      </div>
+      <div class="seg" role="group" aria-label="Repeat a part">
+        <button id="from">Repeat from here</button><button id="to">to here</button><button id="clear" hidden>Stop repeating</button>
+      </div>
+      <button id="wait" class="toggle" aria-pressed="false">Wait for me</button>
+      <button id="orig" class="toggle" aria-pressed="true">Recording</button>
+      <button id="guide" class="toggle" aria-pressed="false">Harmonium</button>
+    </div>
+    <p id="hint">Drag across the strip to repeat a part. Play along by touch, or with the letters <b>A S D F G H J</b> for sa to ni and <b>W E T Y U</b> for the notes between.</p>
+  </section>
+
+  <section id="foot">
+    <div class="samples"><span>Samples</span>
+      <button class="link" data-sample="voice">A person singing</button>
+      <button class="link" data-sample="harmonium">A harmonium tune, made by computer</button>
+    </div>
+    <p>Best with one person singing or one harmonium, with nothing else playing. Tanpura and tabla behind the tune cause wrong notes. Dashed notes are ones to check by ear.</p>
+    <p class="credit">Singing sample: vocadito, clip 9, CC BY 4.0. Recordings stay on this computer.</p>
+  </section>
+</main>
+
+<dialog id="ask" aria-labelledby="askT">
+  <h2 id="askT">What is playing?</h2>
+  <p id="askF"></p>
+  <div class="two">
+    <button data-kind="voice" class="main">One person singing</button>
+    <button data-kind="harmonium" class="main">A harmonium</button>
+  </div>
+  <label id="partL" hidden>Start at <output id="partO">0:00</output><input id="part" type="range" min="0" value="0" step="1"><small>One minute is read at a time.</small></label>
+  <button id="cancel" class="link">Cancel</button>
+</dialog>
+<script src="/app.js" type="module"></script>
+</body>
+</html>
