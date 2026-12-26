@@ -1,0 +1,8 @@
+.venv
+node_modules
+/data
+/third_party
+/eval/cache
+__pycache__
+server.log
+.DS_Store
